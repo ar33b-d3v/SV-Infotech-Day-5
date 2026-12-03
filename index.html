@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asset ManagementDashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>Asset Management</h2>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Dashboard</a></li>
+                    <li><a href="#">Assets</a></li>
+                    <li><a href="#">Assignments</a></li>
+                    <li><a href="#">Maintenance</a></li>
+                    <li><a href="#">Tickets</a></li>
+                    <li><a href="#">Reports</a></li>
+                </ul>
+        </aside>
+        <main class="main-content">
+            <header class="topbar">
+                  <div>
+                <h1>Dashboard</h1>
+                <p>
+                    Asset Management Overview
+                </p>
+                    </div>
+                    <div class="user-profile">Admin</div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <h3>Total Assets</h3>
+                    <p id="totalAssets">0</p>
+                </div>
+                <div class="stat-card available">
+                    <h3>Available Assets</h3>
+                    <p id="availableAssets">0</p>
+                </div>
+                <div class="stat-card assigned">
+                    <h3>Assigned Assets</h3>
+                    <p id="assignedAssets">0</p>
+                </div>
+                <div class="stat-card maintenance">
+                    <h3>Maintenance</h3>
+                    <p id="maintenanceAssets">0</p>
+                    </div>
+                <div class="stat-card tickets">
+                    <h3>Open Tickets</h3>
+                    <p id="openTickets">0</p>
+                </div>
+            </section>
+
+            <section class="charts-grid">
+                    <div class="chart-card">
+                    <h2>Asset Distribution</h2>
+                    <canvas id="assetChart"></canvas>
+                </div>
+                <div class="chart-card">
+                    <h2>Ticket Status</h2>
+                    <canvas id="ticketChart"></canvas>
+                </div>
+            </section>
+
+            <section class="activity-card">
+                <h2>Recent Activities</h2>
+               <div id="activityList">
+                    
+                   
+                </div>
+            
+          
+        </main>
+    </div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
